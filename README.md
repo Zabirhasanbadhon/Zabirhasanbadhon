@@ -17,7 +17,7 @@
 
 - 👨‍💻 All of my projects are available at **[_My Profile_](https://github.com/Zabirhasanbadhon)**
 
-- 💬 Ask me about **ML, Python, Java, Android App Development, MySQL**
+- 💬 Ask me about **ML, Python, Java, Android App Development, MySQL, Foreign Trade Sales**
 - 👨‍💻 Please Visit **[_My Website_](https://www.zabirhasan.com/)**
 
 - 📫 How to reach me **_zabirhasanbadhon@gmail.com_**
