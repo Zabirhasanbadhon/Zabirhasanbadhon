@@ -165,12 +165,6 @@ My Study field is Software Engineering from My Diploma Course, I am a passionate
 
 
 <p align="center">
-  <img src="https://coolreadme.xyz/api/cat-card?user=zabirhasanbadhon" alt="Cat Streak" />
-</p>
-
-
-
-<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=zabirhasanbadhon&show_icons=true&locale=en" 
        alt="GitHub Stats" width="600" />
 </p>
@@ -178,4 +172,8 @@ My Study field is Software Engineering from My Diploma Course, I am a passionate
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=zabirhasanbadhon" 
        alt="GitHub Streak" width="600" />
+</p>
+
+<p align="center">
+  <img src="https://coolreadme.xyz/api/cat-card?user=zabirhasanbadhon" alt="Cat Streak" />
 </p>
