@@ -159,10 +159,6 @@ My Study field is Software Engineering from My Diploma Course, I am a passionate
 </p>
 
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zabirhasanbadhon&layout=compact&langs_count=8&theme=dark&card_width=400" alt="Top Langs" />
-</p>
-
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=zabirhasanbadhon&show_icons=true&locale=en" 
