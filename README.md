@@ -164,7 +164,7 @@ My Study field is Software Engineering from My Diploma Course, I am a passionate
 </p>
 
 <p align="center">
-  <img src="https://coolreadme.xyz/api/cat-card?user=zabirhasanbadhon" alt="Cat Streak" width="500" />
+  <img src="https://coolreadme.xyz/api/cat-card?user=zabirhasanbadhon" alt="Cat Streak" width="600" />
 </p>
 
 
