@@ -16,14 +16,14 @@
 - 🤝 I’m looking for help with **Python Projects**
 
 - 👨‍💻 All of my projects are available at **[_My Profile_](https://github.com/Zabirhasanbadhon)**
-
-- 💬 Ask me about **Machine Learning, Python, Java, Android App Development, MySQL, Digital Twin , Foreign Trade Sales**
   
 - 🌐 Please Visit **[_My Website_](https://www.zabirhasan.com/)**
   
 - 💼 LinkedIn **[_ZaBir HaSan_](www.linkedin.com/in/zabir-hasan-379897266)**
   
 - 📧 Contact **_zabirhasanbadhon@gmail.com_**
+  
+- 💬 Ask me about **Machine Learning, Python, Java, Android App Development, MySQL, Digital Twin , Foreign Trade Sales**
 
 
 
