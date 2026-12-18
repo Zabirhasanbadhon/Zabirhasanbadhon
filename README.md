@@ -177,6 +177,3 @@ My Study field is Software Engineering from My Diploma Course, I am a passionate
 <p align="center">
   <img src="https://coolreadme.xyz/api/cat-card?user=zabirhasanbadhon" alt="Cat Streak" />
 </p>
-
-![Repo Commit Sparkline](https://YOUR-INSTANCE.WORKERS.DEV/api/sparkline?username=Zabirhasanbadhon&repo=ZaBir-WeatherSphere
-&days=14&theme=radical)
