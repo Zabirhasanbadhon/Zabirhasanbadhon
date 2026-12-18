@@ -106,11 +106,6 @@ My Study field is Software Engineering from My Diploma Course, I am a passionate
     <img src="https://www.vectorlogo.zone/logos/cisco/cisco-ar21.svg" alt="networking" width="40" height="40"/>
   </a>
 
-  <!-- Photoshop -->
-  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/>
-  </a>
-
   <!-- Python -->
   <a href="https://www.python.org" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
@@ -125,6 +120,42 @@ My Study field is Software Engineering from My Diploma Course, I am a passionate
   <a href="https://www.arduino.cc" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg" alt="iot" width="40" height="40"/>
   </a>
+
+  <!-- Jupyter -->
+<a href="https://jupyter.org" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original-wordmark.svg" alt="jupyter" width="40" height="40"/>
+</a>
+
+<!-- OpenCV -->
+<a href="https://opencv.org" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="opencv" width="40" height="40"/>
+</a>
+
+<!-- YOLO (Font Awesome Free, CC BY 4.0) -->
+<a href="https://ultralytics.com" target="_blank" rel="noreferrer">
+  <img src="https://proicons.com/icon/570588.svg" alt="yolo" width="40" height="40"/>
+</a>
+
+<!-- TensorFlow -->
+<a href="https://www.tensorflow.org" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="tensorflow" width="40" height="40"/>
+</a>
+
+<!-- Abaqus CAE (no stable CDN, use text badge instead) -->
+<a href="https://www.3ds.com/products/simulia/abaqus" target="_blank" rel="noreferrer">
+  <img src="https://img.shields.io/badge/Abaqus-CAE-FF6F00?style=flat-square" alt="abaqus cae" height="40"/>
+</a>
+
+<!-- Flask -->
+<a href="https://flask.palletsprojects.com" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original-wordmark.svg" alt="flask" width="40" height="40"/>
+</a>
+
+<!-- Canva -->
+<a href="https://www.canva.com" target="_blank" rel="noreferrer">
+  <img src="https://www.vectorlogo.zone/logos/canva/canva-icon.svg" alt="canva" width="40" height="40"/>
+</a>
+
 </p>
 
 
