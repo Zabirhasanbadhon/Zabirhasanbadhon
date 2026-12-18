@@ -159,6 +159,9 @@ My Study field is Software Engineering from My Diploma Course, I am a passionate
 </p>
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=zabirhasanbadhon&layout=compact&langs_count=8&theme=dark)
+![Contribution Heatmap](https://YOUR-INSTANCE.WORKERS.DEV/api/heatmap?username=zabirhasanbadhon)
+![Cat Streak](https://coolreadme.xyz/api/cat-card?user=zabirhasanbadhon)
+
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=zabirhasanbadhon&show_icons=true&locale=en" 
