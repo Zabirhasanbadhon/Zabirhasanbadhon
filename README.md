@@ -18,14 +18,12 @@
 - 👨‍💻 All of my projects are available at **[_My Profile_](https://github.com/Zabirhasanbadhon)**
 
 - 💬 Ask me about **ML, Python, Java, Android App Development, MySQL, Foreign Trade Sales**
+  
 - 👨‍💻 Please Visit **[_My Website_](https://www.zabirhasan.com/)**
-- 🔗 Other Ways to Reach Me
-
-| Platform | Handle | Best for |
-|---|---|---|
-| 🐙 GitHub | [ZaBir HaSan]([https://github.com/yourusername](https://github.com/Zabirhasanbadhon)) | Issues, PRs, code questions |
-| 💼 LinkedIn | [ZaBir HaSan](www.linkedin.com/in/zabir-hasan-379897266) | Professional inquiries |
-| 🌐 Email | [zabirhasanbadhon@gmai.com](mailto: zabirhasanbadhon@gmail.com) | Contact |
+  
+- 💼 LinkedIn | [ZaBir HaSan](www.linkedin.com/in/zabir-hasan-379897266)
+  
+- 🌐 Contact | [The Best Way to Reach Me](zabirhasanbadhon@gmail.com)
 
 
 
