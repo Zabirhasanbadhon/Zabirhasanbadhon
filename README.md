@@ -178,4 +178,3 @@ My Study field is Software Engineering from My Diploma Course, I am a passionate
   <img src="https://coolreadme.xyz/api/cat-card?user=zabirhasanbadhon" alt="Cat Streak" />
 </p>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zabirhasanbadhon&layout=compact&theme=transparent" alt="Top Langs" />
