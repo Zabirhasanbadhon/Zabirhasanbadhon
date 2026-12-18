@@ -160,6 +160,12 @@ My Study field is Software Engineering from My Diploma Course, I am a passionate
 
 
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=zabirhasanbadhon&show_icons=true&locale=en" alt="zabirhasanbadhon" /></p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=zabirhasanbadhon&show_icons=true&locale=en" 
+       alt="GitHub Stats" width="500" />
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=zabirhasanbadhon&" alt="zabirhasanbadhon" /></p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=zabirhasanbadhon" 
+       alt="GitHub Streak" width="500" />
+</p>
