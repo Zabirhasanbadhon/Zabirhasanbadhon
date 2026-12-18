@@ -164,6 +164,7 @@ My Study field is Software Engineering from My Diploma Course, I am a passionate
 </p>
 
 ![Cat Streak](https://coolreadme.xyz/api/cat-card?user=zabirhasanbadhon)
+[![trophy](https://github-profile-trophy.vercel.app/?username=zabirhasanbadhon)](https://github.com/ryo-ma/github-profile-trophy)
 
 
 <p align="center">
