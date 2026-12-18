@@ -22,7 +22,6 @@
 
 - 📫 How to reach me **_zabirhasanbadhon@gmail.com_**
 
-- ⚡ Fun fact **I am Funny**
 
 
 
