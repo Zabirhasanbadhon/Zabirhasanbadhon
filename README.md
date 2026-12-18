@@ -160,7 +160,7 @@ My Study field is Software Engineering from My Diploma Course, I am a passionate
 
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zabirhasanbadhon&layout=compact&langs_count=8&theme=dark&card_width=400" alt="Top Langs" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zabirhasanbadhon&layout=compact&langs_count=8&theme=dark&card_width=500" alt="Top Langs" />
 </p>
 
 ![Cat Streak](https://coolreadme.xyz/api/cat-card?user=zabirhasanbadhon)
