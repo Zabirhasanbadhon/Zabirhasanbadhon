@@ -19,11 +19,11 @@
 
 - 💬 Ask me about **ML, Python, Java, Android App Development, MySQL, Foreign Trade Sales**
   
-- 👨‍💻 Please Visit **[_My Website_](https://www.zabirhasan.com/)**
+- 🌐 Please Visit **[_My Website_](https://www.zabirhasan.com/)**
   
 - 💼 LinkedIn **[_ZaBir HaSan_](www.linkedin.com/in/zabir-hasan-379897266)**
   
-- 🌐 Contact **[_zabirhasanbadhon@gmail.com_]**
+- 📧 Contact **_zabirhasanbadhon@gmail.com_**
 
 
 
