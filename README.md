@@ -23,7 +23,7 @@
   
 - 💼 LinkedIn **[_ZaBir HaSan_](www.linkedin.com/in/zabir-hasan-379897266)**
   
-- 🌐 Contact **[_The Best Way to Reach Me_](zabirhasanbadhon@gmail.com)**
+- 🌐 Contact **[_zabirhasanbadhon@gmail.com_]**
 
 
 
