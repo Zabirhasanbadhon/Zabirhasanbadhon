@@ -13,7 +13,7 @@
 
 - 👯 I’m looking to collaborate on **Open-Source Projects**
 
-- 🤝 I’m looking for help with **Python Projects**
+- 🤝 Keen for assistance with my **Python Projects**
 
 - 👨‍💻 All of my projects are available at **[_My Profile_](https://github.com/Zabirhasanbadhon)**
   
